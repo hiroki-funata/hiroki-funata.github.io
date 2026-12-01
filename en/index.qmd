@@ -38,10 +38,14 @@ DFT　/　DFTB　/　W–C₆₀　/　Electronic structure
 [PROFILE]{.eyebrow}
 
 ## About me
+::: {.portrait-frame}
+![](../assets/profile.jpg){fig-alt="Portrait of Hiroki Funata"}
+:::
+
 :::
 ::: {.section-body}
 ::: {.profile-name}
-Hiroki Funata [船田 宙軌]{.roman-name lang=ja}
+Hiroki Funata
 :::
 
 | | |
