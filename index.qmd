@@ -38,11 +38,13 @@ DFT　/　DFTB　/　W–C₆₀　/　Electronic structure
 [PROFILE]{.eyebrow}
 
 ## プロフィール
-:::
-::: {.section-body}
+
 ::: {.portrait-frame}
 ![](assets/profile.jpg){fig-alt="船田宙軌のプロフィール写真"}
 :::
+
+:::
+::: {.section-body}
 ::: {.profile-name}
 船田 宙軌 [Hiroki Funata]{.roman-name}
 :::
