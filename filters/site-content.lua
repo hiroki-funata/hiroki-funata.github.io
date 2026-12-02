@@ -45,8 +45,14 @@ local function asset(path,prefix)
   return prefix..path
 end
 local function anchor(url,label,extra)
+  -- URLが未設定・空欄なら、名前だけを表示する
+  if type(url) ~= 'string' or url:match('^%s*$') then
+    return label
+  end
+
   local attributes = extra or ''
 
+  -- 外部リンクは別タブで開く
   if url:match('^https?://') then
     attributes = attributes
       .. ' target="_blank" rel="noopener noreferrer"'
