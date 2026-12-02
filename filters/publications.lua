@@ -88,8 +88,8 @@ function Div(div)
         end
         add(links(e.urls,lang))
         if type(e.doi)=='string' then add('<p class="record-links"><a href="https://doi.org/'..esc(e.doi)..'" target="_blank" rel="noopener noreferrer">DOI</a></p>') end
-      add('</ol></section>')
-    end
+        add('</ol></section>')
+        end
   end
   local visible_awards={}
   for _,a in ipairs(d.awards or {}) do
