@@ -2,6 +2,13 @@
 lang: ja
 pagetitle: "研究紹介 | Hiroki Funata"
 description: "金属–分子界面、外部電場、電荷移動・分極・電子放出を対象としたDFT・DFTBによる電子状態計算。船田宙軌の研究紹介。"
+header-includes: |
+  <link rel="canonical" href="https://hiroki-funata.github.io/research.html">
+  <link rel="alternate" hreflang="ja" href="https://hiroki-funata.github.io/research.html">
+  <link rel="alternate" hreflang="en" href="https://hiroki-funata.github.io/en/research.html">
+  <link rel="alternate" hreflang="x-default" href="https://hiroki-funata.github.io/research.html">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Hiroki Funata", "alternateName": "船田宙軌", "url": "https://hiroki-funata.github.io/", "image": "https://hiroki-funata.github.io/assets/profile.jpg", "sameAs": ["https://orcid.org/0009-0005-1863-5869"], "jobTitle": "Master's Student (M2)", "affiliation": {"@type": "CollegeOrUniversity", "name": "Kindai University"}}</script>
+  <script defer src="assets/contact.js"></script>
 ---
 
 ```{=html}

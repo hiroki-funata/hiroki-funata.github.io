@@ -1,68 +1,79 @@
-# Hiroki Funata — researcher website
+# 研究者個人サイト：従来のアップロード手順＋JSON一元管理
 
-Quartoで構築した日英の個人サイト。白・濃紺のデザイン、写真、現在のM2の身分を維持しています。
+## 変更点
 
-## ページを編集する
+公開方法は以前と同じです。ファイルを編集してGitHubにアップロードすると、既存と同じGitHub Actionsが `quarto render` を実行し、Pagesに公開します。
 
-- `index.qmd` / `en/index.qmd`：プロフィール・連絡先
-- `research.qmd` / `en/research.qmd`：研究紹介
-- `publications.qmd` / `en/publications.qmd`：研究業績ページの枠（各業績はここに書かない）
-- `assets/styles-v2.css`：現在の共通デザイン。旧`styles.css`は未使用。
-- `assets/profile.jpg`：プロフィール写真。`.portrait-frame`で丸く表示。
-- `assets/contact.js`：メールアドレスのuser/domainを一元管理。HTMLには(at)の代替表示を残す。JavaScript実行後にmailtoリンクへ置換。これは完全なスパム防止策ではありません。
+業績の一元管理は `data/publications.json` に残しています。Quartoに同梱されたLuaで読み込むため、Pythonのインストール・実行、事前生成、事後処理は不要です。`filters/publications.lua`は通常編集しません。
 
-## 業績を追加する
+## 最初の差し替え
 
-**`data/publications.json`だけを更新**すると、次のビルド時に日英両方へ反映されます。
+1. ZIPを解凍し、`quarto-json-upload-site`フォルダを開きます。
+2. **フォルダ自体ではなく中身**をGitHubリポジトリの一番上へアップロードし、同名ファイルを上書きします。ZIPそのものはアップロードしません。
+3. `_quarto.yml`、`filters/`、`data/`、日英の`publications.qmd`を含め、ソース一式を反映してください。
+4. **`.github/workflows/publish.yml`も必ず差し替えます。** Finderで隠しフォルダを表示するには `⌘ + Shift + .` を押します。難しい場合は、別添の `publish.yml` を開いて全文をコピーし、GitHubで既存の `.github/workflows/publish.yml` を開いて編集し、全文を置き換えて保存してください。
+5. GitHub Actionsが成功したら公開ページを再読み込みします。PagesのSourceは以前と同じGitHub Actionsのままです。
 
-1. 必要なら`authors`に著者IDと`ja`/`en`の氏名を追加。
-2. `entries`に既存項目をコピーし、重複しない`id`（半角小文字・数字・ハイフン）を付ける。
-3. `date`は`YYYY-MM`。`title.ja`/`title.en`、`event.ja`/`event.en`を記入。
-4. `authors`は公式資料の順番の著者ID。全著者未確認なら`authors_complete:false`とし、`presenter`に確認できる発表者を指定。この場合は発表者のみ表示。
-5. `presentation_type`は`poster`（ポスター）、`oral`（口頭）、`invited`（招待）。`number`、`doi`は未確認なら`null`。`urls`は確認済みの公開URLと日英のリンク名。
-6. `category`は`presentation`、`article`（査読付き論文）、`preprint`、`grant`。発表以外は`venue`に日英の誌名・助成機関名を入れる（`event`は空にするか省略）。分類はデータがある時だけ表示。
-7. 受賞は`awards`に追加し、`presentation_id`で対象発表へ関連づける。発表側の`award_id`にも賞のIDを設定。発表欄と受賞欄の両方に自動表示。
-8. 確認済みで公開可能な項目のみ`public:true`にする。
+このworkflowはPython処理を追加する前の版と同じです。旧 `scripts/`、`_includes/`、`docs/` がGitHubに残っても呼び出しません。削除不要です。`data/`は今回も使用するので残してください。旧READMEも今回のREADMEで上書きします。
 
-件数、年別表示、新しい順への並び替え、本人名の太字、日英の表示は自動です。`_includes/publications-*.qmd`は生成ファイルなので直接編集しません。英訳には`title_en_status:"translation"`と記録しています。公式英語題目を確認した場合に更新できます。
+## 普段の編集箇所
 
-**未公開論文・機密情報はこの公開リポジトリに入れないでください。** `public:false`はページに出さないための仕組みで、公開リポジトリ内の情報を非公開にするものではありません。
+|内容|編集ファイル|
+|---|---|
+|業績・受賞（日英共通）|`data/publications.json`|
+|日本語プロフィール・写真・連絡先|`index.qmd`|
+|英語プロフィール・写真・連絡先|`en/index.qmd`|
+|研究紹介|`research.qmd` / `en/research.qmd`|
+|研究業績ページの見出し等|`publications.qmd` / `en/publications.qmd`|
+|見た目・写真の丸い表示|`assets/styles-v2.css`|
+|メールアドレス|`assets/contact.js`のuser/domain（代替(at)表記は日英index.qmd）|
 
-著者表記の本人確認・情報源・未確認事項は`docs/verification.md`を参照。
+## JSONで業績を追加・修正
 
-## ビルドと確認
+- `authors`：著者IDに対する日英の氏名。本人のIDは`funata`です。
+- `entries`：業績一覧。既存項目をひとまとまりコピーして、重複しない`id`に変更します。
+- `date`：`YYYY-MM`。新しい順・年別に自動表示します。
+- `title`と`event`：`ja`が日本語、`en`が英語。
+- `authors`：著者IDを正式な著者順に並べます。
+- `authors_complete:false`：全共著者が不明な場合。`presenter`の氏名だけを「発表者」として表示します。
+- `presentation_type`：`poster`（ポスター）、`oral`（口頭）、`invited`（招待）。
+- `number`：発表番号。不明なら`null`。
+- `urls`：リンクが不要なら`[]`。追加するときは下記の形式です。
+- `doi`：`10.`から始まるDOI文字列。不明・不要なら`null`。
+- `award_id`：関連する受賞のID。受賞なしなら`null`。
+- `awards`：受賞情報。`presentation_id`を対象発表のIDと一致させます。
+- `public:true`：サイトに表示。`false`は表示から除外しますが、公開GitHub内の情報は非公開になりません。未公開論文・機密情報はファイルに記入しないでください。
+- `category`：`presentation`、`article`、`preprint`、`grant`。発表以外は誌名や助成機関を`venue:{"ja":"...","en":"..."}`に記載し、`event`を省略します。空の分類は表示しません。
 
-Python 3.9以降（標準ライブラリのみ）とQuarto 1.11.9を使用。
+リンク1件の例（`urls`の配列内に入れる要素）：
 
-```sh
-python3 scripts/generate_publications.py
-quarto render
-python3 scripts/check_site.py
+```json
+{
+  "url": "https://example.org/program",
+  "label": {"ja": "プログラム", "en": "Program"}
+}
 ```
 
-通常は`quarto render`のpre-renderで業績を再生成します。新規クローンには生成済みincludeも含めています。includeを削除した場合は最初のコマンドで再生成してください。
+**JSONは括弧・カンマも必要です。** 配列の最後の項目の後にはカンマを付けません。ファイル末尾にある `]` と `}` も削除しないでください。今回、欠けていた末尾の括弧は修復済みです。
 
-`post-render`の`scripts/finalize_site.py`が以下を自動生成します。
+`publications.qmd`内の`.publications-data`の枠は業績の表示場所です。業績本文をここへ書いても一元管理されないため、本文はJSON側を編集してください。
 
-- canonical、日英hreflang、Person構造化データ
-- OGP/Twitterカード（`assets/social-card.png`、1200×630）
-- 6ページと日英の対応を含む`sitemap.xml`
-- CSS/JSの内容に応じたURLバージョン（古いキャッシュ対策）
+## ビルド
 
-ページ追加時は`_quarto.yml`のrenderリスト、`scripts/finalize_site.py`と`check_site.py`のページ一覧も更新してください。`_site`は出力先で、直接編集しません。
+Quarto 1.11.9で、以前と同じコマンドのみです。
 
-## GitHub Pagesへ公開
+```sh
+quarto render
+```
 
-`main`への変更で`.github/workflows/publish.yml`がビルド、検証、公開します。PagesのSourceはGitHub Actions。失敗した検証では公開されません。
+- Python、pre-render/post-render、独自の追加ビルドコマンドはありません。
+- JSONからの日英表示・件数集計はQuartoのフィルター内で行います。
+- `sitemap.xml`はQuarto標準機能が生成します。
+- 検索用メタ情報、Search Console認証タグ、メール表示、写真は維持しています。
+- `_site/`は出力先で、編集・アップロードは不要です。
 
-GitHubのブラウザで編集する場合も、JSONデータを保存すれば自動更新されます。ローカル編集では上の確認コマンドを実行してから変更をpushします。
+## 収録内容
 
-## Google Search Console
+最新のGitHubでの編集を尊重し、発表5件・受賞1件を収録。4月の発表と発表欄の資料リンクは復活させていません。受賞欄の研究室報告リンクは残しています。Sinha・栁澤の訂正、本人名の太字、受賞表記を維持しました。
 
-所有権確認タグは`_quarto.yml`に保持しています。既存の確認済みプロパティを使います。
-
-1. Search Consoleで`https://hiroki-funata.github.io/`のプロパティを選択。
-2. 「サイトマップ」に`sitemap.xml`を入力して送信（未送信の場合）。
-3. 「URL検査」で日本語・英語トップページを調べ、必要に応じてインデックス登録をリクエスト。
-
-検索への登録・表示時期を保証するものではありません。公開後の実データはSearch Consoleで確認してください。
+理工マスターズの全共著者・発表番号は未確認のため、発表者として記載。英語題目・一部会合名は説明訳です。

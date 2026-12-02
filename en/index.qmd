@@ -2,6 +2,13 @@
 description: "Hiroki Funata, Master's Student (M2) at Kindai University. Research on metal–molecule interfaces, electric fields, and electronic structure using DFT and DFTB."
 pagetitle: "Hiroki Funata | Computational Chemistry"
 lang: en
+header-includes: |
+  <link rel="canonical" href="https://hiroki-funata.github.io/en/">
+  <link rel="alternate" hreflang="ja" href="https://hiroki-funata.github.io/">
+  <link rel="alternate" hreflang="en" href="https://hiroki-funata.github.io/en/">
+  <link rel="alternate" hreflang="x-default" href="https://hiroki-funata.github.io/">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Hiroki Funata", "alternateName": "船田宙軌", "url": "https://hiroki-funata.github.io/", "image": "https://hiroki-funata.github.io/assets/profile.jpg", "sameAs": ["https://orcid.org/0009-0005-1863-5869"], "jobTitle": "Master's Student (M2)", "affiliation": {"@type": "CollegeOrUniversity", "name": "Kindai University"}}</script>
+  <script defer src="../assets/contact.js"></script>
 ---
 
 ```{=html}

@@ -2,6 +2,13 @@
 description: "船田宙軌の研究者個人サイト。近畿大学大学院総合理工学研究科 物質系工学専攻・博士前期課程2年。金属–分子界面、電場と電子状態をDFT・DFTBで研究。"
 pagetitle: "船田宙軌 | 計算化学・電子状態計算"
 lang: ja
+header-includes: |
+  <link rel="canonical" href="https://hiroki-funata.github.io/">
+  <link rel="alternate" hreflang="ja" href="https://hiroki-funata.github.io/">
+  <link rel="alternate" hreflang="en" href="https://hiroki-funata.github.io/en/">
+  <link rel="alternate" hreflang="x-default" href="https://hiroki-funata.github.io/">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Hiroki Funata", "alternateName": "船田宙軌", "url": "https://hiroki-funata.github.io/", "image": "https://hiroki-funata.github.io/assets/profile.jpg", "sameAs": ["https://orcid.org/0009-0005-1863-5869"], "jobTitle": "Master's Student (M2)", "affiliation": {"@type": "CollegeOrUniversity", "name": "Kindai University"}}</script>
+  <script defer src="assets/contact.js"></script>
 ---
 
 ```{=html}

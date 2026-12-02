@@ -19,4 +19,3 @@ nav a[aria-current="page"]{color:var(--accent);text-decoration:underline;text-de
 .records li p {
   color: var(--ink);
 }
-

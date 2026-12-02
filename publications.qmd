@@ -2,6 +2,13 @@
 lang: ja
 pagetitle: "研究業績 | Hiroki Funata"
 description: "船田宙軌の研究業績。DFT・DFTB、フラーレン吸着タングステン表面に関する学会発表・研究報告と受賞。"
+header-includes: |
+  <link rel="canonical" href="https://hiroki-funata.github.io/publications.html">
+  <link rel="alternate" hreflang="ja" href="https://hiroki-funata.github.io/publications.html">
+  <link rel="alternate" hreflang="en" href="https://hiroki-funata.github.io/en/publications.html">
+  <link rel="alternate" hreflang="x-default" href="https://hiroki-funata.github.io/publications.html">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Hiroki Funata", "alternateName": "船田宙軌", "url": "https://hiroki-funata.github.io/", "image": "https://hiroki-funata.github.io/assets/profile.jpg", "sameAs": ["https://orcid.org/0009-0005-1863-5869"], "jobTitle": "Master's Student (M2)", "affiliation": {"@type": "CollegeOrUniversity", "name": "Kindai University"}}</script>
+  <script defer src="assets/contact.js"></script>
 ---
 
 ```{=html}
@@ -18,9 +25,8 @@ description: "船田宙軌の研究業績。DFT・DFTB、フラーレン吸着�
 :::
 
 ::: {.records}
-
-{{< include _includes/publications-ja.qmd >}}
-
+::: {.publications-data data-lang="ja"}
+:::
 :::
 
 ```{=html}
