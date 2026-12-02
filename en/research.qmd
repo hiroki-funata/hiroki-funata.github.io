@@ -66,9 +66,9 @@ I use density functional theory (DFT) and density-functional tight binding (DFTB
 ::: {.section-body}
 I use the following software and tools, selecting them according to the task and system.
 
-- **Electronic-structure calculations:** VASP, Quantum ESPRESSO, DFTB+, ORCA
+- **Electronic-structure calculations:** Quantum ESPRESSO, DFTB+, ORCA
 - **Calculation setup and analysis:** ASE, Python
-- **Atomistic simulations:** Matlantis
+- **Atomistic simulations:** Matlantis, LAMMPS
 
 I consider the approximations and computational conditions of each method when interpreting results and assessing applicability.
 :::
