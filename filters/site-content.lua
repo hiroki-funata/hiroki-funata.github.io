@@ -2,7 +2,7 @@
 -- No files are written and no pre/post-render commands are required.
 local root=quarto.project.directory
 local data={}
-for _,name in ipairs({'profile','home','research','contact','site'}) do
+for _,name in ipairs({'profile','home','research','contact','site','profile_rows'}) do
   local f,err=io.open(root..'/data/'..name..'.json','r')
   if not f then error('data/'..name..'.json: '..tostring(err),0) end
   local text=f:read('*a');f:close()
@@ -45,21 +45,14 @@ local function asset(path,prefix)
   return prefix..path
 end
 local function anchor(url,label,extra)
-  -- URLが未設定・空欄なら、名前だけを表示する
-  if type(url) ~= 'string' or url:match('^%s*$') then
-    return label
-  end
-
-  local attributes = extra or ''
-
-  -- 外部リンクは別タブで開く
+  if type(url)~='string' or url:match('^%s*$') then return label end
+  local attributes=extra or ''
   if url:match('^https?://') then
-    attributes = attributes
-      .. ' target="_blank" rel="noopener noreferrer"'
+    attributes=attributes..' target="_blank" rel="noopener noreferrer"'
   end
-
   return '<a href="'..esc(url)..'"'..attributes..'>'..label..'</a>'
 end
+
 function Pandoc(doc)
   local lang=pandoc.utils.stringify(doc.meta.lang or 'ja')
   local page=pandoc.utils.stringify(doc.meta['site-page'])
@@ -127,12 +120,12 @@ function Pandoc(doc)
     add('<section class="content-section" id="profile"><div class="section-heading"><p><span class="eyebrow">PROFILE</span></p><h2>'..t('home.profile_heading')..'</h2><div class="portrait-frame"><img src="'..asset(data.profile.photo.path,prefix)..'" loading="lazy" alt="'..t('profile.photo.alt')..'"></div></div><div class="section-body">')
     add('<div class="profile-name"><p>'..t('profile.name')..(lang=='ja' and (' <span class="roman-name">'..str('profile.name','en')..'</span>') or '')..'</p></div>')
     add('<table aria-label="'..t('home.profile_heading')..'"><tbody>')
-    for _,key in ipairs({'affiliation','laboratory','supervisor','status','methods','keywords','orcid'}) do
-      local value
-      if key=='laboratory' or key=='supervisor' then value=anchor(data.profile[key].url,t('profile.'..key..'.name'))
-      elseif key=='orcid' then value=anchor('https://orcid.org/'..data.profile.orcid,t('profile.orcid'))
-      else value=t('profile.'..key) end
-      add('<tr><td role="rowheader">'..t('site.profile_labels.'..key)..'</td><td>'..value..'</td></tr>')
+    for i,row in ipairs(data.profile_rows) do
+      local path='profile_rows.'..i
+      local value=t(path..'.value')
+      local url=row.url~=nil and val(path..'.url') or ''
+      value=anchor(url,value)
+      add('<tr><td role="rowheader">'..t(path..'.label')..'</td><td>'..value..'</td></tr>')
     end
     add('</tbody></table></div></section>')
     local email=data.contact.email
@@ -161,3 +154,4 @@ function Pandoc(doc)
   doc.blocks:insert(pandoc.RawBlock('html','</main><footer class="site-footer"><span>'..str('profile.name','en')..' · <span lang="ja">'..str('profile.name','ja')..'</span></span><span>'..t('site.footer')..'</span>'..anchor(alternate,lang=='ja' and 'English' or '日本語',' lang="'..other..'" hreflang="'..other..'"')..'</footer>'))
   return doc
 end
+
