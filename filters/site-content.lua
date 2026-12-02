@@ -45,7 +45,14 @@ local function asset(path,prefix)
   return prefix..path
 end
 local function anchor(url,label,extra)
-  return '<a href="'..esc(url)..'"'..(extra or '')..'>'..label..'</a>'
+  local attributes = extra or ''
+
+  if url:match('^https?://') then
+    attributes = attributes
+      .. ' target="_blank" rel="noopener noreferrer"'
+  end
+
+  return '<a href="'..esc(url)..'"'..attributes..'>'..label..'</a>'
 end
 function Pandoc(doc)
   local lang=pandoc.utils.stringify(doc.meta.lang or 'ja')
