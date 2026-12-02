@@ -1,0 +1,54 @@
+[
+  {
+    "label": {
+      "ja": "所属",
+      "en": "Affiliation"
+    },
+    "value": "${profile.affiliation}"
+  },
+  {
+    "label": {
+      "ja": "研究室",
+      "en": "Laboratory"
+    },
+    "value": "${profile.laboratory.name}",
+    "url": "${profile.laboratory.url}"
+  },
+  {
+    "label": {
+      "ja": "指導教員",
+      "en": "Supervisor"
+    },
+    "value": "${profile.supervisor.name}",
+    "url": "${profile.supervisor.url}"
+  },
+  {
+    "label": {
+      "ja": "身分",
+      "en": "Status"
+    },
+    "value": "${profile.status}"
+  },
+  {
+    "label": {
+      "ja": "専門",
+      "en": "Methods"
+    },
+    "value": "${profile.methods}"
+  },
+  {
+    "label": {
+      "ja": "研究キーワード",
+      "en": "Keywords"
+    },
+    "value": "${profile.keywords}"
+  },
+  {
+    "label": {
+      "ja": "ORCID",
+      "en": "ORCID"
+    },
+    "value": "${profile.orcid}",
+    "url": "https://orcid.org/${profile.orcid}"
+  }
+]
