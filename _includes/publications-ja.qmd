@@ -1,0 +1,47 @@
+```{=html}
+<section aria-labelledby="presentation-heading"><h2 id="presentation-heading">学会発表・研究報告 <span class="record-count">(6)</span></h2>
+<h3 class="record-year">2026年</h3><ol class="record-list">
+<li><article class="record" id="sccj-2026" aria-labelledby="title-sccj-2026"><h4 class="record-title" id="title-sccj-2026">フラーレンが吸着したタングステン表面の大規模電子状態計算</h4>
+<p class="record-authors"><strong>船田 宙軌</strong>、Ravi Kumar、栁澤 啓史、鬼頭 宏任</p>
+<p class="record-venue">日本コンピュータ化学会2026年秋季年会</p>
+<p class="record-meta"><time datetime="2026-11">2026年11月</time> <span aria-hidden="true">·</span> <span class="record-type">ポスター発表</span> · 1P25</p>
+<p class="record-links"><a href="https://drive.google.com/file/d/1gH2FkVQoRuyaLiPVj6uJQVMfVlhJBULw/view">プログラム</a> · <a href="https://sites.google.com/view/2026au/プログラム">プログラム・要旨集案内</a></p>
+</article></li>
+<li><article class="record" id="theochem-2026" aria-labelledby="title-theochem-2026"><h4 class="record-title" id="title-theochem-2026">外部電場下におけるフラーレン吸着タングステン表面のDFTB計算</h4>
+<p class="record-authors"><strong>船田 宙軌</strong>、鬼頭 宏任、Ravi Kumar、栁澤 啓史</p>
+<p class="record-venue">第28回理論化学討論会</p>
+<p class="record-meta"><time datetime="2026-05">2026年5月</time> <span aria-hidden="true">·</span> <span class="record-type">ポスター発表</span> · P228</p>
+<p class="record-links"><a href="https://theocomp.chem.okayama-u.ac.jp/Theochem28_HP/assets/pdf/presentation_list.pdf">発表一覧（PDF）</a></p>
+</article></li>
+<li><article class="record" id="issp-2026" aria-labelledby="title-issp-2026"><h4 class="record-title" id="title-issp-2026">フラーレンが吸着したタングステン表面の電子状態計算</h4>
+<p class="record-authors">発表者：<strong>船田 宙軌</strong></p>
+<p class="record-venue">物性研スパコン成果報告会</p>
+<p class="record-meta"><time datetime="2026-04">2026年4月</time> <span aria-hidden="true">·</span> <span class="record-type">ポスター発表</span></p>
+
+</article></li>
+<li><article class="record" id="ibbc-2026" aria-labelledby="title-ibbc-2026"><h4 class="record-title" id="title-ibbc-2026">フラーレンが吸着したタングステン表面の密度汎関数強束縛計算</h4>
+<p class="record-authors"><strong>船田 宙軌</strong>、鬼頭 宏任、Ravi Kumar、栁澤 啓史、Abhisek Sinha</p>
+<p class="record-venue">2025年度生体医歯工学共同研究拠点成果報告会</p>
+<p class="record-meta"><time datetime="2026-03">2026年3月</time> <span aria-hidden="true">·</span> <span class="record-type">ポスター発表</span> · P3-K45</p>
+<p class="record-links"><a href="https://www.tmd.ac.jp/ibbc/news/report2025.html">開催報告・日程</a></p>
+</article></li>
+<li><article class="record" id="masters-2026" aria-labelledby="title-masters-2026"><h4 class="record-title" id="title-masters-2026">強電場下におけるフラーレン吸着タングステンの理論計算</h4>
+<p class="record-authors">発表者：<strong>船田 宙軌</strong></p>
+<p class="record-venue">総合理工マスターズ2026</p>
+<p class="record-meta"><time datetime="2026-02">2026年2月</time> <span aria-hidden="true">·</span> <span class="record-type">ポスター発表</span></p>
+<p class="record-award">総合理工マスターズ2026 ポスター賞（物質系工学専攻）</p>
+<p class="record-links"><a href="https://kitoh-nishioka.netlify.app/post/26-02-25/">研究室の受賞報告</a></p>
+</article></li>
+</ol>
+<h3 class="record-year">2025年</h3><ol class="record-list">
+<li><article class="record" id="molsci-2025" aria-labelledby="title-molsci-2025"><h4 class="record-title" id="title-molsci-2025">フラーレンが吸着したタングステン表面のDFTB（密度汎関数強束縛）計算</h4>
+<p class="record-authors"><strong>船田 宙軌</strong>、Ravi Kumar、Abhisek Sinha、栁澤 啓史、鬼頭 宏任</p>
+<p class="record-venue">第19回分子科学討論会2025 広島</p>
+<p class="record-meta"><time datetime="2025-09">2025年9月</time> <span aria-hidden="true">·</span> <span class="record-type">ポスター発表</span> · 1P079</p>
+<p class="record-links"><a href="https://www.molsci.jp/2025/poster_1.html">ポスタープログラム</a></p>
+</article></li>
+</ol></section>
+<section aria-labelledby="awards-heading"><h2 id="awards-heading">受賞 <span class="record-count">(1)</span></h2><ol class="record-list">
+<li><article class="record"><h3 class="record-title">総合理工マスターズ2026 ポスター賞（物質系工学専攻）</h3><p><time datetime="2026-02">2026年2月</time></p><p>受賞題目：<a href="#masters-2026">強電場下におけるフラーレン吸着タングステンの理論計算</a></p><p class="record-links"><a href="https://kitoh-nishioka.netlify.app/post/26-02-25/">受賞報告</a></p></article></li>
+</ol></section>
+```

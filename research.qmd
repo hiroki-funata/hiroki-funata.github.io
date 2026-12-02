@@ -1,12 +1,12 @@
 ---
 lang: ja
 pagetitle: "研究紹介 | Hiroki Funata"
-description: "W–C₆₀、電場、電子状態を計算化学から考える。"
+description: "金属–分子界面、外部電場、電荷移動・分極・電子放出を対象としたDFT・DFTBによる電子状態計算。船田宙軌の研究紹介。"
 ---
 
 ```{=html}
 <a class="skip-link" href="#main-content">本文へ移動</a>
-<header class="site-header"><a class="wordmark" href="./">Hiroki Funata<span>船田宙軌</span></a><nav aria-label="メインナビゲーション"><a href="index.html">ホーム</a><a href="research.html" aria-current="page">研究紹介</a><a href="publications.html">研究実績</a><a href="index.html#contact">連絡先</a><a class="language" href="en/research.html" lang="en" hreflang="en">EN</a></nav></header>
+<header class="site-header"><a class="wordmark" href="./">Hiroki Funata<span>船田宙軌</span></a><nav aria-label="メインナビゲーション"><a href="index.html">ホーム</a><a href="research.html" aria-current="page">研究紹介</a><a href="publications.html">研究業績</a><a href="index.html#contact">連絡先</a><a class="language" href="en/research.html" lang="en" hreflang="en">EN</a></nav></header>
 <main>
 ```
 
@@ -22,30 +22,50 @@ W–C₆₀、電場、電子状態を計算化学から考える。
 ::: {.section-heading}
 [RESEARCH]{.eyebrow}
 
-## 研究について
+## 研究テーマ
 :::
 ::: {.section-body}
 [分子と金属表面、そして電場。]{.lead}
 
-DFT計算・DFTB計算を用いた電子状態の解析に関心を持っています。タングステン(W)とフラーレン(C₆₀)を含む系を題材に、分子と表面の相互作用、電場と電子状態の関係を考えています。
+タングステン（W）表面にフラーレン（C₆₀）が吸着した系を題材に、金属–分子界面の電子状態を計算化学の観点から研究しています。DFT・DFTBによる計算を通じて、分子と表面の相互作用や、外部電場に対する応答の理解を目指しています。
 
 ::: {.research-row}
-### W–C₆₀
-タングステンとフラーレン。金属と分子が接する系を、電子状態の観点から捉えます。
+### 金属–分子界面
+吸着構造や吸着エネルギー、バンド構造などに着目し、分子と金属表面が接することで電子状態がどのように変化するかを検討しています。
 :::
 ::: {.research-row}
-### 電場と電子状態
-外部電場と分子・表面の電子状態との関係に着目しています。
+### 電場・電荷移動・分極
+外部電場による電子状態の変化を、界面での電荷移動や分極と関連づけて考えています。電場の有無や計算条件による違いを比較し、系の応答を調べます。
+:::
+::: {.research-row}
+### 電子放出
+分子軌道や表面の電子状態と電子放出の関係に関心を持っています。フラーレン吸着タングステンの電界放出現象を理解するための電子状態計算に取り組んでいます。
 :::
 ::: {.research-row}
 ### DFT / DFTB
-密度汎関数理論(DFT)と密度汎関数強束縛法(DFTB)による計算を専門としています。
+密度汎関数理論（DFT）と密度汎関数強束縛法（DFTB）を用い、計算結果の比較を通じて、対象系に対する手法の適用性と精度・計算コストの関係を検討しています。
 :::
 
-[掲載図は研究対象を表現した模式図です。構造最適化・電子密度・電場分布の計算結果ではありません。]{.small-note}
+[学会発表・受賞を見る](publications.html){.text-link}
 :::
 ::::
 
+:::: {.content-section #tools}
+::: {.section-heading}
+[TOOLS]{.eyebrow}
+
+## 計算環境
+:::
+::: {.section-body}
+使用するソフトウェア・ツールは以下のとおりです。目的や対象系に応じて使い分けます。
+
+- **電子状態計算：** VASP、Quantum ESPRESSO、DFTB+、ORCA
+- **計算の準備・解析：** ASE、Python
+- **原子シミュレーション：** Matlantis
+
+各手法の近似や計算条件を踏まえ、結果の解釈と適用範囲を検討します。
+:::
+::::
 
 ```{=html}
 </main>

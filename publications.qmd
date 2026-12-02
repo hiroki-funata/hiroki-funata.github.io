@@ -1,71 +1,25 @@
 ---
 lang: ja
-pagetitle: "研究実績 | Hiroki Funata"
-description: "論文・学会発表・受賞について、情報を整備して掲載します。"
+pagetitle: "研究業績 | Hiroki Funata"
+description: "船田宙軌の研究業績。DFT・DFTB、フラーレン吸着タングステン表面に関する学会発表・研究報告と受賞。"
 ---
 
 ```{=html}
 <a class="skip-link" href="#main-content">本文へ移動</a>
-<header class="site-header"><a class="wordmark" href="./">Hiroki Funata<span>船田宙軌</span></a><nav aria-label="メインナビゲーション"><a href="index.html">ホーム</a><a href="research.html">研究紹介</a><a href="publications.html" aria-current="page">研究実績</a><a href="index.html#contact">連絡先</a><a class="language" href="en/publications.html" lang="en" hreflang="en">EN</a></nav></header>
+<header class="site-header"><a class="wordmark" href="./">Hiroki Funata<span>船田宙軌</span></a><nav aria-label="メインナビゲーション"><a href="index.html">ホーム</a><a href="research.html">研究紹介</a><a href="publications.html" aria-current="page">研究業績</a><a href="index.html#contact">連絡先</a><a class="language" href="en/publications.html" lang="en" hreflang="en">EN</a></nav></header>
 <main>
 ```
 
 ::: {.page-intro #main-content}
 [PUBLICATIONS]{.eyebrow}
 
-# 研究実績
+# 研究業績
 
-論文・学会発表・受賞について、情報を整備して掲載します。
 :::
 
 ::: {.records}
 
-## 論文
-
-掲載準備中です。
-
-<!-- 確認済みの情報をここに記載し、上の「掲載準備中です。」を置き換えます。 -->
-
-## 学会発表・研究報告
-
-### 2026年
-
-- **「フラーレンが吸着したタングステン表面の大規模電子状態計算」**  
-  船田 宙軌、Ravi Kumar、栁澤 啓史、鬼頭 宏任  
-  日本コンピュータ化学会2026年秋季年会、2026年11月。  
-  ポスター発表、発表番号：1P25。
-
-- **「外部電場下におけるフラーレン吸着タングステン表面のDFTB計算」**  
-  船田 宙軌、鬼頭 宏任、Ravi Kumar、栁澤 啓史  
-  第28回理論化学討論会、2026年5月。  
-  ポスター発表、発表番号：P228。
-
-- **「フラーレンが吸着したタングステン表面の密度汎関数強束縛計算」**  
-  船田 宙軌、鬼頭 宏任、Ravi Kumar、栁澤 啓史、Abhisek Shinha  
-  2025年度生体医歯工学共同研究拠点成果報告会、2026年3月。  
-  ポスター発表、発表番号：P3-K45。
-
-- **「強電場下におけるフラーレン吸着タングステンの理論計算」**  
-  発表者：船田 宙軌  
-  総合理工マスターズ2026、2026年2月。  
-  ポスター発表。
-
-### 2025年
-
-- **「フラーレンが吸着したタングステン表面のDFTB（密度汎関数強束縛）計算」**  
-  船田 宙軌、Ravi Kumar、Abhisek Sinha、栁澤 啓史、鬼頭 宏任  
-  第19回分子科学討論会2025、2025年9月。  
-  ポスター発表、発表番号：1P079。
-
-<!-- 確認済みの情報をここに記載し、上の「掲載準備中です。」を置き換えます。 -->
-
-## 受賞
-
-- **総合理工マスターズ2026 ポスター賞（物質系工学専攻）**  
-  2026年2月  
-  受賞題目：「強電場下におけるフラーレン吸着タングステンの理論計算」
-
-<!-- 確認済みの情報をここに記載し、上の「掲載準備中です。」を置き換えます。 -->
+{{< include _includes/publications-ja.qmd >}}
 
 :::
 

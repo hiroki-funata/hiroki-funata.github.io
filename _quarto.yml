@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: _site
+  pre-render: python3 scripts/generate_publications.py
+  post-render: python3 scripts/finalize_site.py
   render:
     - index.qmd
     - en/index.qmd
@@ -10,9 +12,10 @@ project:
     - en/publications.qmd
   resources:
     - assets/
+    - robots.txt
 website:
   site-url: https://hiroki-funata.github.io
-  title: "Hiroki Funata | 船田宙軌"
+  title: "Hiroki Funata"
   search: false
   navbar: false
   favicon: assets/favicon.svg
@@ -24,7 +27,6 @@ format:
     anchor-sections: false
     section-divs: false
     title-block-banner: false
-    pagetitle: "Hiroki Funata | 船田宙軌"
     html-math-method: plain
     include-in-header:
       text: |

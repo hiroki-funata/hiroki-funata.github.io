@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "self_author": "funata",
+  "authors": {
+    "funata": {
+      "ja": "船田 宙軌",
+      "en": "Hiroki Funata"
+    },
+    "ravi": {
+      "ja": "Ravi Kumar",
+      "en": "Ravi Kumar"
+    },
+    "sinha": {
+      "ja": "Abhisek Sinha",
+      "en": "Abhisek Sinha"
+    },
+    "yanagisawa": {
+      "ja": "栁澤 啓史",
+      "en": "Hirofumi Yanagisawa"
+    },
+    "kitoh": {
+      "ja": "鬼頭 宏任",
+      "en": "Hirotaka Kitoh-Nishioka"
+    }
+  },
+  "entries": [
+    {
+      "id": "sccj-2026",
+      "category": "presentation",
+      "public": true,
+      "date": "2026-11",
+      "title": {
+        "ja": "フラーレンが吸着したタングステン表面の大規模電子状態計算",
+        "en": "Large-Scale Electronic Structure Calculations of Tungsten Surfaces with Adsorbed Fullerene"
+      },
+      "title_en_status": "translation",
+      "authors": [
+        "funata",
+        "ravi",
+        "yanagisawa",
+        "kitoh"
+      ],
+      "authors_complete": true,
+      "presenter": "funata",
+      "presentation_type": "poster",
+      "event": {
+        "ja": "日本コンピュータ化学会2026年秋季年会",
+        "en": "Society of Computer Chemistry, Japan, 2026 Autumn Meeting"
+      },
+      "event_en_status": "translation",
+      "number": "1P25",
+      "doi": null,
+      "urls": [
+        {
+          "url": "https://drive.google.com/file/d/1gH2FkVQoRuyaLiPVj6uJQVMfVlhJBULw/view",
+          "label": {
+            "ja": "プログラム",
+            "en": "Program"
+          }
+        },
+        {
+          "url": "https://sites.google.com/view/2026au/プログラム",
+          "label": {
+            "ja": "プログラム・要旨集案内",
+            "en": "Program & abstracts"
+          }
+        }
+      ],
+      "award_id": null
+    },
+    {
+      "id": "theochem-2026",
+      "category": "presentation",
+      "public": true,
+      "date": "2026-05",
+      "title": {
+        "ja": "外部電場下におけるフラーレン吸着タングステン表面のDFTB計算",
+        "en": "DFTB Calculations of Tungsten Surfaces with Adsorbed Fullerene under an External Electric Field"
+      },
+      "title_en_status": "translation",
+      "authors": [
+        "funata",
+        "kitoh",
+        "ravi",
+        "yanagisawa"
+      ],
+      "authors_complete": true,
+      "presenter": "funata",
+      "presentation_type": "poster",
+      "event": {
+        "ja": "第28回理論化学討論会",
+        "en": "28th Symposium on Theoretical Chemistry"
+      },
+      "event_en_status": "translation",
+      "number": "P228",
+      "doi": null,
+      "urls": [
+        {
+          "url": "https://theocomp.chem.okayama-u.ac.jp/Theochem28_HP/assets/pdf/presentation_list.pdf",
+          "label": {
+            "ja": "発表一覧（PDF）",
+            "en": "Presentation list (PDF)"
+          }
+        }
+      ],
+      "award_id": null
+    },
+    {
+      "id": "issp-2026",
+      "category": "presentation",
+      "public": true,
+      "date": "2026-04",
+      "title": {
+        "ja": "フラーレンが吸着したタングステン表面の電子状態計算",
+        "en": "Electronic Structure Calculations of Tungsten Surfaces with Adsorbed Fullerene"
+      },
+      "title_en_status": "translation",
+      "authors": [
+        "funata"
+      ],
+      "authors_complete": false,
+      "presenter": "funata",
+      "presentation_type": "poster",
+      "event": {
+        "ja": "物性研スパコン成果報告会",
+        "en": "ISSP Supercomputer Research Report Meeting"
+      },
+      "event_en_status": "translation",
+      "number": null,
+      "doi": null,
+      "urls": [],
+      "award_id": null,
+      "verification": {
+        "status": "user-provided",
+        "notes": "題目・年月・ポスター種別は本人の申告。会合正式名称、共著者、発表番号は未確認。候補イベントと同定しない。"
+      }
+    },
+    {
+      "id": "ibbc-2026",
+      "category": "presentation",
+      "public": true,
+      "date": "2026-03",
+      "title": {
+        "ja": "フラーレンが吸着したタングステン表面の密度汎関数強束縛計算",
+        "en": "Density-Functional Tight-Binding Calculations of Tungsten Surfaces with Adsorbed Fullerene"
+      },
+      "title_en_status": "translation",
+      "authors": [
+        "funata",
+        "kitoh",
+        "ravi",
+        "yanagisawa",
+        "sinha"
+      ],
+      "authors_complete": true,
+      "presenter": "funata",
+      "presentation_type": "poster",
+      "event": {
+        "ja": "2025年度生体医歯工学共同研究拠点成果報告会",
+        "en": "FY2025 Research Results Reporting Meeting of the Joint Research Center for Biomedical Engineering"
+      },
+      "event_en_status": "translation",
+      "number": "P3-K45",
+      "doi": null,
+      "urls": [
+        {
+          "url": "https://www.tmd.ac.jp/ibbc/news/report2025.html",
+          "label": {
+            "ja": "開催報告・日程",
+            "en": "Meeting report & schedule"
+          }
+        }
+      ],
+      "award_id": null
+    },
+    {
+      "id": "masters-2026",
+      "category": "presentation",
+      "public": true,
+      "date": "2026-02",
+      "title": {
+        "ja": "強電場下におけるフラーレン吸着タングステンの理論計算",
+        "en": "Theoretical Calculations of Fullerene Adsorbed on Tungsten under Strong Electric Fields"
+      },
+      "title_en_status": "translation",
+      "authors": [
+        "funata"
+      ],
+      "authors_complete": false,
+      "presenter": "funata",
+      "presentation_type": "poster",
+      "event": {
+        "ja": "総合理工マスターズ2026",
+        "en": "Kindai University Graduate School of Science and Engineering Masters 2026"
+      },
+      "event_en_status": "translation",
+      "number": null,
+      "doi": null,
+      "urls": [
+        {
+          "url": "https://kitoh-nishioka.netlify.app/post/26-02-25/",
+          "label": {
+            "ja": "研究室の受賞報告",
+            "en": "Laboratory award announcement"
+          }
+        }
+      ],
+      "award_id": "masters-poster-2026"
+    },
+    {
+      "id": "molsci-2025",
+      "category": "presentation",
+      "public": true,
+      "date": "2025-09",
+      "title": {
+        "ja": "フラーレンが吸着したタングステン表面のDFTB（密度汎関数強束縛）計算",
+        "en": "DFTB (Density-Functional Tight-Binding) Calculations of Tungsten Surfaces with Adsorbed Fullerene"
+      },
+      "title_en_status": "translation",
+      "authors": [
+        "funata",
+        "ravi",
+        "sinha",
+        "yanagisawa",
+        "kitoh"
+      ],
+      "authors_complete": true,
+      "presenter": "funata",
+      "presentation_type": "poster",
+      "event": {
+        "ja": "第19回分子科学討論会2025 広島",
+        "en": "19th Annual Meeting of the Japan Society for Molecular Science, Hiroshima"
+      },
+      "event_en_status": "translation",
+      "number": "1P079",
+      "doi": null,
+      "urls": [
+        {
+          "url": "https://www.molsci.jp/2025/poster_1.html",
+          "label": {
+            "ja": "ポスタープログラム",
+            "en": "Poster program"
+          }
+        }
+      ],
+      "award_id": null
+    }
+  ],
+  "awards": [
+    {
+      "id": "masters-poster-2026",
+      "date": "2026-02",
+      "title": {
+        "ja": "総合理工マスターズ2026 ポスター賞（物質系工学専攻）",
+        "en": "Poster Award — Masters 2026, Major in Molecular and Material Engineering"
+      },
+      "presentation_id": "masters-2026",
+      "urls": [
+        {
+          "url": "https://kitoh-nishioka.netlify.app/post/26-02-25/",
+          "label": {
+            "ja": "受賞報告",
+            "en": "Award announcement"
+          }
+        }
+      ]
+    }
+  ]
+}

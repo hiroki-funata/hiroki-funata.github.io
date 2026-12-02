@@ -1,12 +1,12 @@
 ---
 lang: en
 pagetitle: "Publications & Presentations | Hiroki Funata"
-description: "Publication, presentation, and award details will be added here."
+description: "Conference presentations and awards of Hiroki Funata: DFT and DFTB calculations of fullerene–tungsten interfaces."
 ---
 
 ```{=html}
 <a class="skip-link" href="#main-content">Skip to content</a>
-<header class="site-header"><a class="wordmark" href="./">Hiroki Funata<span lang="ja">船田宙軌</span></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html" aria-current="page">Publications</a><a href="index.html#contact">Contact</a><a class="language" href="../publications.html" lang="ja" hreflang="ja">日本語</a></nav></header>
+<header class="site-header"><a class="wordmark" href="./">Hiroki Funata<span lang="ja">船田宙軌</span></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html" aria-current="page">Publications &amp; Presentations</a><a href="index.html#contact">Contact</a><a class="language" href="../publications.html" lang="ja" hreflang="ja">日本語</a></nav></header>
 <main>
 ```
 
@@ -15,60 +15,11 @@ description: "Publication, presentation, and award details will be added here."
 
 # Publications & Presentations
 
-Publication, presentation, and award details will be added here.
 :::
 
 ::: {.records}
 
-## Publications
-
-Details are being prepared.
-
-<!-- Add verified entries here and replace the preparation notice above. -->
-
-## Conference Presentations
-
-### 2026
-
-- **Large-Scale Electronic Structure Calculations of Tungsten Surfaces with Adsorbed Fullerene**  
-  Hiroki Funata, Ravi Kumar, Hirofumi Yanagisawa, and Hirotaka Kitoh-Nishioka  
-  Society of Computer Chemistry, Japan, 2026 Autumn Meeting, November 2026.  
-  Poster presentation, 1P25.
-
-- **DFTB Calculations of Tungsten Surfaces with Adsorbed Fullerene under an External Electric Field**  
-  Hiroki Funata, Hirotaka Kitoh-Nishioka, Ravi Kumar, and Hirofumi Yanagisawa  
-  28th Symposium on Theoretical Chemistry, May 2026.  
-  Poster presentation, P228.
-
-- **Electronic Structure Calculations of Tungsten Surfaces with Adsorbed Fullerene**  
-  Presenter: Hiroki Funata  
-  ISSP Supercomputer Research Report Meeting, April 2026.  
-  Poster presentation.
-
-- **Density-Functional Tight-Binding Calculations of Tungsten Surfaces with Adsorbed Fullerene**  
-  Hiroki Funata, Hirotaka Kitoh-Nishioka, Ravi Kumar, Hirofumi Yanagisawa, and Abhisek Shinha  
-  FY2025 Research Results Reporting Meeting of the Joint Research Center for Biomedical Engineering, March 2026.  
-  Poster presentation, P3-K45.
-
-- **Theoretical Calculations of Fullerene Adsorbed on Tungsten under Strong Electric Fields**  
-  Presenter: Hiroki Funata  
-  Kindai University Graduate School of Science and Engineering Masters 2026, February 2026.  
-  Poster presentation. **Poster Award recipient.**
-
-### 2025
-
-- **DFTB (Density-Functional Tight-Binding) Calculations of Tungsten Surfaces with Adsorbed Fullerene**  
-  Hiroki Funata, Ravi Kumar, Abhisek Sinha, Hirofumi Yanagisawa, and Hirotaka Kitoh-Nishioka  
-  19th Annual Meeting of the Japan Society for Molecular Science, September 2025.  
-  Poster presentation, 1P079.
-
-## Honors and Awards
-
-- **Poster Award**  
-  Kindai University Graduate School of Science and Engineering Masters 2026, February 2026.  
-  Awarded for “Theoretical Calculations of Fullerene Adsorbed on Tungsten under Strong Electric Fields.”
-
-<!-- Add verified entries here and replace the preparation notice above. -->
+{{< include ../_includes/publications-en.qmd >}}
 
 :::
 
