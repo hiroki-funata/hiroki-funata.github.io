@@ -1,0 +1,107 @@
+{
+  "navigation": {
+    "label": {
+      "ja": "メインナビゲーション",
+      "en": "Main navigation"
+    },
+    "home": {
+      "ja": "ホーム",
+      "en": "Home"
+    },
+    "research": {
+      "ja": "研究紹介",
+      "en": "Research"
+    },
+    "publications": {
+      "ja": "研究業績",
+      "en": "Publications & Presentations"
+    },
+    "contact": {
+      "ja": "連絡先",
+      "en": "Contact"
+    }
+  },
+  "skip_link": {
+    "ja": "本文へ移動",
+    "en": "Skip to content"
+  },
+  "footer": {
+    "ja": "研究者個人サイト",
+    "en": "Personal research website"
+  },
+  "profile_labels": {
+    "affiliation": {
+      "ja": "所属",
+      "en": "Affiliation"
+    },
+    "laboratory": {
+      "ja": "研究室",
+      "en": "Laboratory"
+    },
+    "supervisor": {
+      "ja": "指導教員",
+      "en": "Supervisor"
+    },
+    "status": {
+      "ja": "身分",
+      "en": "Status"
+    },
+    "methods": {
+      "ja": "専門",
+      "en": "Methods"
+    },
+    "keywords": {
+      "ja": "研究キーワード",
+      "en": "Keywords"
+    },
+    "orcid": {
+      "ja": "ORCID",
+      "en": "ORCID"
+    }
+  },
+  "sharing_image": "assets/social-card.png",
+  "pages": {
+    "home": {
+      "title": {
+        "ja": "${profile.name} | 計算化学・電子状態計算",
+        "en": "${profile.name} | Computational Chemistry"
+      },
+      "description": {
+        "ja": "${profile.name}の研究者個人サイト。${profile.affiliation}・${profile.status}。金属–分子界面、電場と電子状態をDFT・DFTBで研究。",
+        "en": "${profile.name}, ${profile.status} at ${profile.university.name}. Research on metal–molecule interfaces, electric fields, and electronic structure using DFT and DFTB."
+      },
+      "heading": {
+        "ja": "",
+        "en": ""
+      }
+    },
+    "research": {
+      "title": {
+        "ja": "研究紹介 | ${profile.name}",
+        "en": "Research | ${profile.name}"
+      },
+      "description": {
+        "ja": "金属–分子界面、外部電場、電荷移動・分極・電子放出を対象としたDFT・DFTBによる電子状態計算。${profile.name}の研究紹介。",
+        "en": "Research on metal–molecule interfaces, electric fields, charge transfer, polarization, and electron emission using DFT and DFTB."
+      },
+      "heading": {
+        "ja": "研究紹介",
+        "en": "Research"
+      }
+    },
+    "publications": {
+      "title": {
+        "ja": "研究業績 | ${profile.name}",
+        "en": "Publications & Presentations | ${profile.name}"
+      },
+      "description": {
+        "ja": "${profile.name}の研究業績。DFT・DFTB、フラーレン吸着タングステン表面に関する学会発表・研究報告と受賞。",
+        "en": "Conference presentations and awards of ${profile.name}: DFT and DFTB calculations of fullerene–tungsten interfaces."
+      },
+      "heading": {
+        "ja": "研究業績",
+        "en": "Publications & Presentations"
+      }
+    }
+  }
+}

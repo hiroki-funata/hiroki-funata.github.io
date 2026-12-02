@@ -1,10 +1,11 @@
-/* One shared contact address. Keep the two parts separate in source files. */
+/* Contact values are supplied by data/contact.json at build time. */
 (() => {
   'use strict';
-  const user = 'funatahiroki';
-  const domain = 'gmail.com';
   const render = () => {
     document.querySelectorAll('[data-contact-email]').forEach(container => {
+      const user = container.dataset.user;
+      const domain = container.dataset.domain;
+      if (!user || !domain) return;
       const address = [user, domain].join('@');
       const link = document.createElement('a');
       link.className = 'email-link';

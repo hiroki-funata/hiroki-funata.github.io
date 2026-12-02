@@ -1,0 +1,51 @@
+{
+  "name": {
+    "ja": "船田 宙軌",
+    "en": "Hiroki Funata"
+  },
+  "university": {
+    "name": {
+      "ja": "近畿大学",
+      "en": "Kindai University"
+    },
+    "url": "https://www.kindai.ac.jp/"
+  },
+  "affiliation": {
+    "ja": "近畿大学大学院総合理工学研究科 物質系工学専攻",
+    "en": "Major in Molecular and Material Engineering, Graduate School of Science and Engineering, Kindai University"
+  },
+  "laboratory": {
+    "name": {
+      "ja": "理論物理化学研究室",
+      "en": "Theoretical Physical Chemistry Laboratory"
+    },
+    "url": "https://kitoh-nishioka.netlify.app/"
+  },
+  "supervisor": {
+    "name": {
+      "ja": "鬼頭 宏任 准教授",
+      "en": "Associate Professor Hirotaka Kitoh-Nishioka"
+    },
+    "url": "https://www.kindai.ac.jp/science-engineering/education/teachers/detail/15_kitoh_hirotaka.html"
+  },
+  "status": {
+    "ja": "博士前期課程2年（M2）",
+    "en": "Master's Student (M2)"
+  },
+  "methods": {
+    "ja": "DFT計算・DFTB計算",
+    "en": "DFT and DFTB calculations"
+  },
+  "keywords": {
+    "ja": "W–C₆₀、電場、電子状態",
+    "en": "W–C₆₀, electric fields, electronic structure"
+  },
+  "orcid": "0009-0005-1863-5869",
+  "photo": {
+    "path": "assets/profile.jpg",
+    "alt": {
+      "ja": "${profile.name}のプロフィール写真",
+      "en": "Portrait of ${profile.name}"
+    }
+  }
+}

@@ -1,35 +1,6 @@
 ---
 lang: en
-pagetitle: "Publications & Presentations | Hiroki Funata"
-description: "Conference presentations and awards of Hiroki Funata: DFT and DFTB calculations of fullerene–tungsten interfaces."
-header-includes: |
-  <link rel="canonical" href="https://hiroki-funata.github.io/en/publications.html">
-  <link rel="alternate" hreflang="ja" href="https://hiroki-funata.github.io/publications.html">
-  <link rel="alternate" hreflang="en" href="https://hiroki-funata.github.io/en/publications.html">
-  <link rel="alternate" hreflang="x-default" href="https://hiroki-funata.github.io/publications.html">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Hiroki Funata", "alternateName": "船田宙軌", "url": "https://hiroki-funata.github.io/", "image": "https://hiroki-funata.github.io/assets/profile.jpg", "sameAs": ["https://orcid.org/0009-0005-1863-5869"], "jobTitle": "Master's Student (M2)", "affiliation": {"@type": "CollegeOrUniversity", "name": "Kindai University"}}</script>
-  <script defer src="../assets/contact.js"></script>
+site-page: publications
 ---
 
-```{=html}
-<a class="skip-link" href="#main-content">Skip to content</a>
-<header class="site-header"><a class="wordmark" href="./">Hiroki Funata<span lang="ja">船田宙軌</span></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html" aria-current="page">Publications &amp; Presentations</a><a href="index.html#contact">Contact</a><a class="language" href="../publications.html" lang="ja" hreflang="ja">日本語</a></nav></header>
-<main>
-```
-
-::: {.page-intro #main-content}
-[PUBLICATIONS]{.eyebrow}
-
-# Publications & Presentations
-
-:::
-
-::: {.records}
-::: {.publications-data data-lang="en"}
-:::
-:::
-
-```{=html}
-</main>
-<footer class="site-footer"><span>Hiroki Funata · <span lang="ja">船田宙軌</span></span><span>Personal research website</span><a href="../publications.html" lang="ja" hreflang="ja">日本語</a></footer>
-```
+<!-- 本文はdata/*.jsonからQuartoが生成します。 -->

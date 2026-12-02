@@ -3,8 +3,7 @@
   "self_author": "funata",
   "authors": {
     "funata": {
-      "ja": "船田 宙軌",
-      "en": "Hiroki Funata"
+      "profile": true
     },
     "ravi": {
       "ja": "Ravi Kumar",

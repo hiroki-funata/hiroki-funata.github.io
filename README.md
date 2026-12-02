@@ -1,32 +1,45 @@
-# 研究者個人サイト：従来のアップロード手順＋JSON一元管理
+# 研究者サイト：日英共通データ版
 
-## 変更点
+## 公開方法は以前と同じ
 
-公開方法は以前と同じです。ファイルを編集してGitHubにアップロードすると、既存と同じGitHub Actionsが `quarto render` を実行し、Pagesに公開します。
+ファイルをGitHubにアップロードすると、GitHub Actionsが `quarto render` を実行して公開します。Python、事前生成、追加コマンドは不要です。今回はGitHub側を変更していません。
 
-業績の一元管理は `data/publications.json` に残しています。Quartoに同梱されたLuaで読み込むため、Pythonのインストール・実行、事前生成、事後処理は不要です。`filters/publications.lua`は通常編集しません。
+## 今回の差し替え
 
-## 最初の差し替え
+1. all-data-site.zipを解凍します。
+2. all-data-siteフォルダの**中身**をリポジトリの一番上へアップロードし、同名ファイルを上書きします。ZIPや親フォルダ自体はアップロードしません。
+3. data/、filters/、assets/contact.js、_quarto.yml、日英6個の.qmdを含め、一式を同時に反映します。
+4. Actionsの成功を確認し、公開ページを再読み込みします。
 
-1. ZIPを解凍し、`quarto-json-upload-site`フォルダを開きます。
-2. **フォルダ自体ではなく中身**をGitHubリポジトリの一番上へアップロードし、同名ファイルを上書きします。ZIPそのものはアップロードしません。
-3. `_quarto.yml`、`filters/`、`data/`、日英の`publications.qmd`を含め、ソース一式を反映してください。
-4. **`.github/workflows/publish.yml`も必ず差し替えます。** Finderで隠しフォルダを表示するには `⌘ + Shift + .` を押します。難しい場合は、別添の `publish.yml` を開いて全文をコピーし、GitHubで既存の `.github/workflows/publish.yml` を開いて編集し、全文を置き換えて保存してください。
-5. GitHub Actionsが成功したら公開ページを再読み込みします。PagesのSourceは以前と同じGitHub Actionsのままです。
+同梱の `.github/workflows/publish.yml` は従来のものと同じです。現在の正しいワークフローを変更する必要はありません。隠しフォルダはFinderで Command + Shift + . で表示できます。
 
-このworkflowはPython処理を追加する前の版と同じです。旧 `scripts/`、`_includes/`、`docs/` がGitHubに残っても呼び出しません。削除不要です。`data/`は今回も使用するので残してください。旧READMEも今回のREADMEで上書きします。
+旧 scripts/、_includes/、docs/ が残っていても今回の設定からは呼び出しません。_site/は生成結果なので編集・アップロード不要です。
 
-## 普段の編集箇所
+## 今後の編集先
 
-|内容|編集ファイル|
+| 内容 | ファイル |
 |---|---|
-|業績・受賞（日英共通）|`data/publications.json`|
-|日本語プロフィール・写真・連絡先|`index.qmd`|
-|英語プロフィール・写真・連絡先|`en/index.qmd`|
-|研究紹介|`research.qmd` / `en/research.qmd`|
-|研究業績ページの見出し等|`publications.qmd` / `en/publications.qmd`|
-|見た目・写真の丸い表示|`assets/styles-v2.css`|
-|メールアドレス|`assets/contact.js`のuser/domain（代替(at)表記は日英index.qmd）|
+| 氏名・所属・身分・研究室・教員・ORCID・写真パス | data/profile.json |
+| トップの見出し・紹介文・図・ボタン | data/home.json |
+| 研究説明・研究項目・使用ソフトウェア | data/research.json |
+| 連絡先の文章・メール | data/contact.json |
+| 発表・受賞・著者 | data/publications.json |
+| ナビゲーション・ページタイトル・検索説明・各種ラベル | data/site.json |
+| 色・余白・写真の大きさなど | assets/styles-v2.css |
+
+通常はJSONだけを編集してアップロードします。画像を差し替える場合はassets/に画像をアップロードし、profile.jsonのphoto.path等を変更します。画像パスはassets/から指定します。
+
+## 日英の文章と共通情報
+
+`ja`に日本語、`en`に英語を書きます。自動翻訳は行わないため、文章を変更する際は両方を更新してください。ORCID・URL・画像パス・ソフトウェア名など共通項目は一度だけ記入します。
+
+`${profile.name}`、`${profile.status}`などは別の共通項目への参照です。そのまま残すことでプロフィールの変更が紹介文や検索用情報にも反映されます。本人の著者データにある `"profile": true` はprofile.jsonの氏名を使用する指定です。
+
+JSONの文章は通常のテキストです。HTMLやMarkdownの装飾は解釈しません。引用符・括弧・カンマを維持し、配列末尾には余計なカンマを付けないでください。
+
+メールはcontact.jsonのemail.userとemail.domainに分けて保存します（@は入れません）。共通JavaScriptが表示時に結合します。JavaScript無効時には(at)表示になります。
+
+.qmdは言語とページの指定だけを持ち、本文は共通データから生成されます。本文を.qmdに追記しても反映されません。配置を変える場合はfilters/site-content.luaを、業績の表示形式はfilters/publications.luaを編集します。
 
 ## JSONで業績を追加・修正
 
@@ -56,24 +69,19 @@
 
 **JSONは括弧・カンマも必要です。** 配列の最後の項目の後にはカンマを付けません。ファイル末尾にある `]` と `}` も削除しないでください。今回、欠けていた末尾の括弧は修復済みです。
 
-`publications.qmd`内の`.publications-data`の枠は業績の表示場所です。業績本文をここへ書いても一元管理されないため、本文はJSON側を編集してください。
 
-## ビルド
-
-Quarto 1.11.9で、以前と同じコマンドのみです。
+## ビルド・検索設定
 
 ```sh
 quarto render
 ```
 
-- Python、pre-render/post-render、独自の追加ビルドコマンドはありません。
-- JSONからの日英表示・件数集計はQuartoのフィルター内で行います。
-- `sitemap.xml`はQuarto標準機能が生成します。
-- 検索用メタ情報、Search Console認証タグ、メール表示、写真は維持しています。
-- `_site/`は出力先で、編集・アップロードは不要です。
+Quarto 1.11.9で確認。フィルターはQuarto同梱のLuaで動きます。日英6ページ、sitemap.xml、検索用情報を生成します。公開URLは_quarto.ymlのwebsite.site-urlで管理します。URLを変える場合はrobots.txtも更新してください。
 
-## 収録内容
+Search Consoleの認証タグ、白とネイビーのCSS、写真と図を維持しています。SNS共有画像はassets/social-card.pngです。画像内の文字はJSON変更では変わらないため、必要なら画像自体を差し替えてください。
 
-最新のGitHubでの編集を尊重し、発表5件・受賞1件を収録。4月の発表と発表欄の資料リンクは復活させていません。受賞欄の研究室報告リンクは残しています。Sinha・栁澤の訂正、本人名の太字、受賞表記を維持しました。
+## 掲載情報
 
-理工マスターズの全共著者・発表番号は未確認のため、発表者として記載。英語題目・一部会合名は説明訳です。
+最新の編集を引き継ぎ、発表5件・受賞1件を収録しています。削除済みの4月の発表や発表欄の資料リンク、VASPは復活させていません。受賞欄の研究室リンクは維持しています。英語研究紹介の旧バンド構造の記述は、日本語に合わせて分極・電荷移動へそろえました。
+
+未確認の共著者・発表番号は補っていません。未公開情報は公開リポジトリのJSONにも書かないでください。

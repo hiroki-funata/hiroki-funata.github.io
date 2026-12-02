@@ -13,15 +13,9 @@ project:
     - robots.txt
 website:
   site-url: https://hiroki-funata.github.io
-  title: "Hiroki Funata"
   search: false
   navbar: false
   favicon: assets/favicon.svg
-  open-graph:
-    image: assets/social-card.png
-  twitter-card:
-    card-style: summary_large_image
-    image: assets/social-card.png
 format:
   html:
     theme: none
@@ -38,4 +32,5 @@ format:
 lang: ja
 
 filters:
+  - filters/site-content.lua
   - filters/publications.lua

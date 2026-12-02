@@ -1,0 +1,41 @@
+{
+  "eyebrow": "COMPUTATIONAL CHEMISTRY",
+  "headline": {
+    "ja": [
+      "電子状態から、",
+      "分子と表面を考える。"
+    ],
+    "en": [
+      "Exploring molecules",
+      "and surfaces through",
+      "electronic structure."
+    ]
+  },
+  "subtitle": {
+    "ja": "${profile.affiliation}",
+    "en": "${profile.status} · ${profile.university.name}"
+  },
+  "buttons": {
+    "research": {
+      "ja": "研究について",
+      "en": "Explore research"
+    },
+    "contact": {
+      "ja": "お問い合わせ",
+      "en": "Get in touch"
+    }
+  },
+  "illustration": {
+    "path": "assets/w-c60.svg",
+    "alt": {
+      "ja": "タングステン表面上のフラーレンと電場を示す模式図。計算結果ではありません。",
+      "en": "W–C₆₀ schematic: fullerene above a tungsten surface with electric-field arrows; not a calculation result."
+    },
+    "label": "W–C₆₀ / ELECTRIC FIELD / ELECTRONIC STRUCTURE"
+  },
+  "methods_strip": "DFT　/　DFTB　/　W–C₆₀　/　Electronic structure",
+  "profile_heading": {
+    "ja": "プロフィール",
+    "en": "About me"
+  }
+}

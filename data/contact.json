@@ -1,0 +1,15 @@
+{
+  "heading": {
+    "ja": "研究についてのお問い合わせ",
+    "en": "Let’s talk about research."
+  },
+  "intro": {
+    "ja": "研究に関するご連絡は、以下のメールアドレスまでお願いいたします。",
+    "en": "For research inquiries, please get in touch by email."
+  },
+  "email": {
+    "user": "funatahiroki",
+    "domain": "gmail.com",
+    "fallback_separator": "(at)"
+  }
+}

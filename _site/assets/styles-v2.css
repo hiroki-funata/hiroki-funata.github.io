@@ -72,8 +72,3 @@ nav a[aria-current="page"]{color:var(--accent);text-decoration:underline;text-de
   .records .record-title { font-size: 1.05rem; }
   .portrait-frame { margin-bottom: 1rem; }
 }
-
-/* Directly edited Markdown publication lists. */
-.records li, .records li p { color: var(--ink); }
-.records li { padding-bottom: .8rem; }
-.records h3 { margin-top: 1.5rem; }

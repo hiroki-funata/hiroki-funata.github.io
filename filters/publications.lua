@@ -36,6 +36,10 @@ function Div(div)
   local function add(s) table.insert(out,s) end
   local function author(id)
     local a=d.authors[id];if not a then fail('Unknown author ID: '..tostring(id)) end
+    if a.profile then
+      local f=assert(io.open(quarto.project.directory..'/data/profile.json','r'))
+      local profile=quarto.json.decode(f:read('*a'));f:close();a=profile.name
+    end
     local name=esc(a[lang]);return id==d.self_author and ('<strong>'..name..'</strong>') or name
   end
   for _,a in ipairs(d.awards or {}) do
