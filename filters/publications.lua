@@ -25,7 +25,7 @@ local function links(items,lang)
   local out={}
   for _,item in ipairs(items or {}) do
     if type(item.url)~='string' or not item.url:match('^https://') then fail('URL must start with https://') end
-    table.insert(out,'<a href="'..esc(item.url)..'">'..esc(item.label[lang])..'</a>')
+    table.insert(out,'<a href="'..esc(item.url)..'" target="_blank" rel="noopener noreferrer">'..esc(item.label[lang])..'</a>')
   end
   return #out>0 and ('<p class="record-links">'..table.concat(out,' · ')..'</p>') or ''
 end
@@ -87,9 +87,7 @@ function Div(div)
           add('<p class="record-award">'..esc(a.title[lang])..'</p>')
         end
         add(links(e.urls,lang))
-        if type(e.doi)=='string' then add('<p class="record-links"><a href="https://doi.org/'..esc(e.doi)..'">DOI</a></p>') end
-        add('</article></li>')
-      end
+        if type(e.doi)=='string' then add('<p class="record-links"><a href="https://doi.org/'..esc(e.doi)..'" target="_blank" rel="noopener noreferrer">DOI</a></p>') end
       add('</ol></section>')
     end
   end
