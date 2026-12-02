@@ -50,22 +50,7 @@
       "event_en_status": "translation",
       "number": "1P25",
       "doi": null,
-      "urls": [
-        {
-          "url": "https://drive.google.com/file/d/1gH2FkVQoRuyaLiPVj6uJQVMfVlhJBULw/view",
-          "label": {
-            "ja": "プログラム",
-            "en": "Program"
-          }
-        },
-        {
-          "url": "https://sites.google.com/view/2026au/プログラム",
-          "label": {
-            "ja": "プログラム・要旨集案内",
-            "en": "Program & abstracts"
-          }
-        }
-      ],
+      "urls": [],
       "award_id": null
     },
     {
@@ -94,46 +79,8 @@
       "event_en_status": "translation",
       "number": "P228",
       "doi": null,
-      "urls": [
-        {
-          "url": "https://theocomp.chem.okayama-u.ac.jp/Theochem28_HP/assets/pdf/presentation_list.pdf",
-          "label": {
-            "ja": "発表一覧（PDF）",
-            "en": "Presentation list (PDF)"
-          }
-        }
-      ],
-      "award_id": null
-    },
-    {
-      "id": "issp-2026",
-      "category": "presentation",
-      "public": true,
-      "date": "2026-04",
-      "title": {
-        "ja": "フラーレンが吸着したタングステン表面の電子状態計算",
-        "en": "Electronic Structure Calculations of Tungsten Surfaces with Adsorbed Fullerene"
-      },
-      "title_en_status": "translation",
-      "authors": [
-        "funata"
-      ],
-      "authors_complete": false,
-      "presenter": "funata",
-      "presentation_type": "poster",
-      "event": {
-        "ja": "物性研スパコン成果報告会",
-        "en": "ISSP Supercomputer Research Report Meeting"
-      },
-      "event_en_status": "translation",
-      "number": null,
-      "doi": null,
       "urls": [],
-      "award_id": null,
-      "verification": {
-        "status": "user-provided",
-        "notes": "題目・年月・ポスター種別は本人の申告。会合正式名称、共著者、発表番号は未確認。候補イベントと同定しない。"
-      }
+      "award_id": null
     },
     {
       "id": "ibbc-2026",
@@ -162,15 +109,7 @@
       "event_en_status": "translation",
       "number": "P3-K45",
       "doi": null,
-      "urls": [
-        {
-          "url": "https://www.tmd.ac.jp/ibbc/news/report2025.html",
-          "label": {
-            "ja": "開催報告・日程",
-            "en": "Meeting report & schedule"
-          }
-        }
-      ],
+      "urls": [],
       "award_id": null
     },
     {
@@ -196,15 +135,7 @@
       "event_en_status": "translation",
       "number": null,
       "doi": null,
-      "urls": [
-        {
-          "url": "https://kitoh-nishioka.netlify.app/post/26-02-25/",
-          "label": {
-            "ja": "研究室の受賞報告",
-            "en": "Laboratory award announcement"
-          }
-        }
-      ],
+      "urls": [],
       "award_id": "masters-poster-2026"
     },
     {
@@ -234,18 +165,7 @@
       "event_en_status": "translation",
       "number": "1P079",
       "doi": null,
-      "urls": [
-        {
-          "url": "https://www.molsci.jp/2025/poster_1.html",
-          "label": {
-            "ja": "ポスタープログラム",
-            "en": "Poster program"
-          }
-        }
-      ],
-      "award_id": null
-    }
-  ],
+      "urls": [],
   "awards": [
     {
       "id": "masters-poster-2026",
