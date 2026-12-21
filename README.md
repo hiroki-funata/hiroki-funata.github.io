@@ -45,7 +45,8 @@ JSONの文章は通常のテキストです。HTMLやMarkdownの装飾は解釈�
 
 - `authors`：著者IDに対する日英の氏名。本人のIDは`funata`です。
 - `entries`：業績一覧。既存項目をひとまとまりコピーして、重複しない`id`に変更します。
-- `date`：`YYYY-MM`。新しい順・年別に自動表示します。
+- `date`：`YYYY-MM`。新しい順・年別に自動表示します。査読付き論文は任意で `published_on`（`YYYY-MM-DD`）を追加すると公開日まで表示されます。
+- `open_access:true`：査読付き論文に Open Access を表示します。公開済みの `article` はトップページの最新情報にも新しい順に最大3件表示され、日英の業績ページへリンクします。
 - `title`と`event`：`ja`が日本語、`en`が英語。
 - `authors`：著者IDを正式な著者順に並べます。
 - `authors_complete:false`：全共著者が不明な場合。`presenter`の氏名だけを「発表者」として表示します。

@@ -2,7 +2,7 @@
 -- No files are written and no pre/post-render commands are required.
 local root=quarto.project.directory
 local data={}
-for _,name in ipairs({'profile','home','research','contact','site','profile_rows'}) do
+for _,name in ipairs({'profile','home','research','contact','site','profile_rows','publications'}) do
   local f,err=io.open(root..'/data/'..name..'.json','r')
   if not f then error('data/'..name..'.json: '..tostring(err),0) end
   local text=f:read('*a');f:close()
@@ -117,6 +117,35 @@ function Pandoc(doc)
     add('<p>'..t('home.subtitle')..'</p><p>'..anchor('research.html',t('home.buttons.research'),' class="button"')..' '..anchor('#contact',t('home.buttons.contact'),' class="text-link"')..'</p></div>')
     add('<div class="hero-visual"><img class="molecule-image" src="'..asset(data.home.illustration.path,prefix)..'" alt="'..t('home.illustration.alt')..'"><p><span class="figure-label">'..t('home.illustration.label')..'</span></p></div></div>')
     add('<div class="methods-strip"><p>'..t('home.methods_strip')..'</p></div>')
+    -- Derive the latest publication news from the same data as the bilingual records.
+    local recent={}
+    for _,entry in ipairs(data.publications.entries or {}) do
+      if entry.public==true and entry.category=='article' then table.insert(recent,entry) end
+    end
+    table.sort(recent,function(a,b)
+      local ad,bd=a.published_on or a.date,b.published_on or b.date
+      return ad==bd and a.id>b.id or ad>bd
+    end)
+    if #recent>0 then
+      add('<section class="content-section" id="news" aria-labelledby="news-heading"><div class="section-heading"><h2 id="news-heading">'..(lang=='ja' and '最新情報' or 'Latest News')..'</h2></div><div class="section-body">')
+      for i=1,math.min(3,#recent) do
+        local e=recent[i]
+        local date=e.published_on or e.date
+        local shown=date
+        if lang=='ja' then
+          local y,m,d=date:match('^(%d%d%d%d)%-(%d%d)%-(%d%d)$')
+          if y then shown=y..'年'..tonumber(m)..'月'..tonumber(d)..'日'
+          else y,m=date:match('^(%d%d%d%d)%-(%d%d)$');if y then shown=y..'年'..tonumber(m)..'月' end end
+        end
+        local venue=(e.venue or {})[lang] or ''
+        add('<article class="record"><p class="small-note"><time datetime="'..esc(date)..'">'..esc(shown)..'</time> · '..(lang=='ja' and '共著論文掲載' or 'Co-authored article published')..'</p>')
+        add('<h3>'..anchor('publications.html#'..e.id,esc(e.title[lang]))..'</h3>')
+        add('<p>'..esc(venue)..'</p>')
+        if type(e.doi)=='string' then add('<p>'..anchor('https://doi.org/'..e.doi,lang=='ja' and '論文を読む' or 'Read the article',' class="text-link"')..'</p>') end
+        add('</article>')
+      end
+      add('</div></section>')
+    end
     add('<section class="content-section" id="profile"><div class="section-heading"><p><span class="eyebrow">PROFILE</span></p><h2>'..t('home.profile_heading')..'</h2><div class="portrait-frame"><img src="'..asset(data.profile.photo.path,prefix)..'" loading="lazy" alt="'..t('profile.photo.alt')..'"></div></div><div class="section-body">')
     add('<div class="profile-name"><p>'..t('profile.name')..(lang=='ja' and (' <span class="roman-name">'..str('profile.name','en')..'</span>') or '')..'</p></div>')
     add('<table aria-label="'..t('home.profile_heading')..'"><tbody>')
