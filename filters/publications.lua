@@ -16,9 +16,15 @@ end
 local categories={article={'査読付き論文','Peer-Reviewed Articles'},preprint={'プレプリント','Preprints'},presentation={'学会発表・研究報告','Conference Presentations'},grant={'研究助成','Research Funding'}}
 local types={poster={'ポスター発表','Poster presentation'},oral={'口頭発表','Oral presentation'},invited={'招待講演','Invited talk'}}
 local months={'January','February','March','April','May','June','July','August','September','October','November','December'}
-local function date_text(date,lang)
+local function date_text(date,lang,published_on)
   local y,m=date:match('^(%d%d%d%d)%-(%d%d)$');m=tonumber(m)
   if not y or not m or m<1 or m>12 then fail('date must use YYYY-MM: '..tostring(date)) end
+  if published_on then
+    local py,pm,pd=published_on:match('^(%d%d%d%d)%-(%d%d)%-(%d%d)$')
+    local day=tonumber(pd)
+    if py~=y or tonumber(pm)~=m or not day or day<1 or day>31 then fail('published_on must be YYYY-MM-DD in the entry month: '..tostring(published_on)) end
+    return lang=='ja' and (y..'年'..m..'月'..day..'日') or (day..' '..months[m]..' '..y)
+  end
   return lang=='ja' and (y..'年'..m..'月') or (months[m]..' '..y)
 end
 local function links(items,lang)
@@ -34,13 +40,13 @@ function Div(div)
   local lang=div.attributes['data-lang'] or 'ja';local ix=lang=='ja' and 1 or 2
   local d=load_data();local entries={};local by_id={};local awards={};local out={}
   local function add(s) table.insert(out,s) end
-  local function author(id)
+  local function author(id,name_lang)
     local a=d.authors[id];if not a then fail('Unknown author ID: '..tostring(id)) end
     if a.profile then
       local f=assert(io.open(quarto.project.directory..'/data/profile.json','r'))
       local profile=quarto.json.decode(f:read('*a'));f:close();a=profile.name
     end
-    local name=esc(a[lang]);return id==d.self_author and ('<strong>'..name..'</strong>') or name
+    local name=esc(a[name_lang or lang]);return id==d.self_author and ('<strong>'..name..'</strong>') or name
   end
   for _,a in ipairs(d.awards or {}) do
     if awards[a.id] then fail('Duplicate award ID: '..a.id) end
@@ -50,7 +56,7 @@ function Div(div)
     if type(e.id)~='string' or not e.id:match('^[a-z0-9-]+$') or by_id[e.id] then fail('Missing, invalid or duplicate entry ID') end
     by_id[e.id]=e
     if not categories[e.category] then fail('Unknown category for '..e.id) end
-    date_text(e.date,lang)
+    date_text(e.date,lang,e.published_on)
     if not e.title.ja or not e.title.en then fail('Both language titles required for '..e.id) end
     if type(e.public)~='boolean' then fail('public must be true or false') end
     if e.public then table.insert(entries,e) end
@@ -69,13 +75,16 @@ function Div(div)
         end
         add('<li><article class="record" id="'..e.id..'"><h4 class="record-title">'..esc(e.title[lang])..'</h4>')
         local names={}
+        -- Journal and preprint citations use their original romanized author names in both languages.
+        local original_names=category=='article' or category=='preprint'
         if e.authors_complete then
-          for _,id in ipairs(e.authors) do table.insert(names,author(id)) end
+          for _,id in ipairs(e.authors) do table.insert(names,author(id,original_names and 'en' or lang)) end
         else table.insert(names,(lang=='ja' and '発表者：' or 'Presenter: ')..author(e.presenter)) end
-        add('<p class="record-authors">'..table.concat(names,lang=='ja' and '、' or ', ')..'</p>')
+        add('<p class="record-authors">'..table.concat(names,(lang=='ja' and not original_names) and '、' or ', ')..'</p>')
         local event=e.event or e.venue or {}
         add('<p class="record-venue">'..esc(event[lang])..'</p>')
-        local meta='<time datetime="'..esc(e.date)..'">'..date_text(e.date,lang)..'</time>'
+        local meta='<time datetime="'..esc(e.published_on or e.date)..'">'..date_text(e.date,lang,e.published_on)..'</time>'
+        if category=='article' and e.open_access==true then meta=meta..' · <span class="record-type">Open Access</span>' end
         if category=='presentation' then
           if not types[e.presentation_type] then fail('Use poster, oral or invited for '..e.id) end
           meta=meta..' · <span class="record-type">'..types[e.presentation_type][ix]..'</span>'
@@ -87,7 +96,7 @@ function Div(div)
           add('<p class="record-award">'..esc(a.title[lang])..'</p>')
         end
         add(links(e.urls,lang))
-        if type(e.doi)=='string' then add('<p class="record-links"><a href="https://doi.org/'..esc(e.doi)..'" target="_blank" rel="noopener noreferrer">DOI</a></p>') end
+        if type(e.doi)=='string' then add('<p class="record-links"><a href="https://doi.org/'..esc(e.doi)..'" target="_blank" rel="noopener noreferrer">DOI: '..esc(e.doi)..'</a></p>') end
         add('</article></li>')
       end
       add('</ol></section>')
