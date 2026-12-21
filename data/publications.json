@@ -20,9 +20,45 @@
     "kitoh": {
       "ja": "鬼頭 宏任",
       "en": "Hirotaka Kitoh-Nishioka"
+    },
+    "barbato": {
+      "ja": "Pasquale Barbato",
+      "en": "Pasquale Barbato"
+    },
+    "lambert": {
+      "ja": "Neill Lambert",
+      "en": "Neill Lambert"
     }
   },
   "entries": [
+    {
+      "id": "natcomms-2026",
+      "category": "article",
+      "public": true,
+      "date": "2026-12",
+      "published_on": "2026-12-21",
+      "title": {
+        "ja": "Photon-energy-programmable subnanometric electron birth-site control",
+        "en": "Photon-energy-programmable subnanometric electron birth-site control"
+      },
+      "authors": [
+        "yanagisawa",
+        "sinha",
+        "ravi",
+        "funata",
+        "barbato",
+        "lambert",
+        "kitoh"
+      ],
+      "authors_complete": true,
+      "venue": {
+        "ja": "Nature Communications 17, 12516 (2026)",
+        "en": "Nature Communications 17, 12516 (2026)"
+      },
+      "doi": "10.1038/s41467-026-80705-3",
+      "open_access": true,
+      "urls": []
+    },
     {
       "id": "sccj-2026",
       "category": "presentation",
